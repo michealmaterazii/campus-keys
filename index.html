@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Campus Keys: rooms and studios near the University of Buea</title>
+<meta name="description" content="Rooms, studios and self-contained flats in Molyko, Bonduma, Malingo and around UB. Every room visited by us, with the real rent and advance. Ask on WhatsApp if it is still free.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Campus Keys, Buea">
+<meta property="og:description" content="Tap a quarter on the map of Buea and see the rooms free there, with the real rent.">
+<meta property="og:image" content="assets/img/molyko.webp">
+<meta name="theme-color" content="#f5f3ee">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500..700&family=DM+Sans:opsz,wght@9..40,400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/></symbol>
+  <symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13" cy="4" r="2"/><path d="m7 21 3-7 3 2v5M10 14l1-5 4 3 3 1M8 10l3-1"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap top__in">
+    <a class="top__logo" href="#top"><img src="assets/brand/logo-nav.svg" width="214" height="44" alt="Campus Keys"></a>
+    <nav class="top__nav" aria-label="Main">
+      <a href="#map">Map</a>
+      <a href="#rooms">Rooms</a>
+      <a href="#quarters">Quarters</a>
+      <a href="#words">House words</a>
+      <a href="#how">How it works</a>
+    </nav>
+    <a class="top__phone" href="tel:+237650304701"><svg class="ic"><use href="#i-phone"/></svg>650 304 701</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. The map -->
+  <section class="hero" id="map">
+    <div class="wrap">
+      <div class="hero__head">
+        <h1 class="hero__title">Find a room near&nbsp;campus.</h1>
+        <p class="hero__lead">Tap a quarter of Buea to see the rooms free there this week. We have visited every one, and the rent you see is the rent you pay.</p>
+      </div>
+
+      <div class="map" data-map>
+       <div class="map__inner">
+        <svg class="map__art" viewBox="0 0 1000 600" aria-hidden="true">
+          <!-- the mountain, top right -->
+          <path class="map__mountain" d="M560 120 C640 70 700 40 760 30 C800 24 830 28 860 38 C900 52 950 80 1000 110"/>
+          <text class="map__note" x="790" y="78">Mount Cameroon ↗</text>
+          <!-- streams -->
+          <path class="map__stream" d="M80 140 C160 200 210 260 240 340 C270 420 300 500 260 600"/>
+          <path class="map__stream" d="M940 230 C880 300 860 360 870 430 C880 500 930 560 960 600"/>
+          <!-- side roads -->
+          <path class="map__road map__road--side" d="M330 400 C300 340 260 300 210 250"/>
+          <path class="map__road map__road--side" d="M410 350 C450 330 500 330 540 352"/>
+          <path class="map__road map__road--side" d="M330 400 C300 440 270 470 220 500"/>
+          <path class="map__road map__road--side" d="M640 250 C700 280 740 320 770 380"/>
+          <!-- the main road, Mile 17 up to Great Soppo -->
+          <path class="map__road" d="M60 560 C160 500 260 450 330 400 C400 350 470 300 540 270 C610 240 660 200 720 170 C760 150 800 140 840 140"/>
+          <!-- campus -->
+          <g class="map__campus"><rect x="352" y="420" width="96" height="58" rx="10"/><text x="400" y="455">UB</text></g>
+          <text class="map__note" x="352" y="500">University of Buea</text>
+        </svg>
+
+        <button class="pin" data-q="Mile 17" style="--x:9%;--y:88%"></button>
+        <button class="pin" data-q="Molyko" style="--x:31%;--y:64%"></button>
+        <button class="pin" data-q="Bokwai" style="--x:19%;--y:39%"></button>
+        <button class="pin" data-q="Malingo" style="--x:20%;--y:84%"></button>
+        <button class="pin" data-q="Bonduma" style="--x:54%;--y:56%"></button>
+        <button class="pin" data-q="Checkpoint" style="--x:58%;--y:41%"></button>
+        <button class="pin" data-q="Great Soppo" style="--x:80%;--y:24%"></button>
+        <button class="pin" data-q="Small Soppo" style="--x:77%;--y:63%"></button>
+
+       </div>
+        <p class="map__legend">Map not to scale · <span data-total>0</span> rooms free this week<span class="map__swipe"> · swipe the map →</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Rooms -->
+  <section class="rooms" id="rooms">
+    <div class="wrap">
+      <header class="rooms__head">
+        <h2 data-rooms-title>All rooms</h2>
+        <div class="filters" data-filters>
+          <span class="filters__label">I can pay</span>
+          <button class="chip is-on" data-max="0">Any rent</button>
+          <button class="chip" data-max="25000">up to 25,000</button>
+          <button class="chip" data-max="40000">up to 40,000</button>
+          <button class="chip" data-max="60000">up to 60,000</button>
+        </div>
+      </header>
+      <p class="rooms__showing"><span data-showing></span> <button class="link" data-clear hidden>Show every quarter</button></p>
+      <div class="grid" data-grid></div>
+      <p class="rooms__none" data-none hidden>No room in that quarter fits that rent right now. Ask us on WhatsApp and we will tell you when one comes free.</p>
+    </div>
+  </section>
+
+  <!-- 3. Know the quarters -->
+  <section class="quarters" id="quarters">
+    <div class="wrap">
+      <h2>Know the quarters</h2>
+      <div class="quarters__grid">
+        <figure class="quarters__big">
+          <img src="assets/img/molyko.webp" srcset="assets/img/molyko-800.webp 800w, assets/img/molyko.webp 1600w" sizes="(min-width: 960px) 58vw, 100vw" width="1600" height="1000" loading="lazy" alt="Rooftops of Molyko, Buea, under the clouds of the mountain">
+          <figcaption>Molyko from above, the mountain in the clouds behind.</figcaption>
+        </figure>
+        <div class="quarters__side">
+          <dl class="qlist">
+            <div><dt>Molyko</dt><dd>At the UB gate. Busy, loud on Fridays, everything five minutes away.</dd><dd class="qlist__rent">18,000 to 55,000 F</dd></div>
+            <div><dt>Bonduma</dt><dd>A 12 minute walk. Quieter streets, more space for the money.</dd><dd class="qlist__rent">30,000 to 60,000 F</dd></div>
+            <div><dt>Malingo and Bokwai</dt><dd>Further out and the cheapest. Good if you don't mind the walk or a bike.</dd><dd class="qlist__rent">15,000 to 25,000 F</dd></div>
+          </dl>
+          <figure class="quarters__small">
+            <img src="assets/img/blocks.webp" srcset="assets/img/blocks-800.webp 800w, assets/img/blocks.webp 1280w" sizes="(min-width: 960px) 34vw, 100vw" width="1280" height="960" loading="lazy" alt="Student apartment blocks in Molyko seen from above">
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. House words -->
+  <section class="words" id="words">
+    <div class="wrap words__grid">
+      <header class="words__head">
+        <h2>Buea house words, explained</h2>
+        <p>New in Buea? This is what a landlord means.</p>
+      </header>
+      <dl class="dict">
+        <div><dt>Room</dt><dd>One room, sharing the toilet, bathroom and kitchen with the other tenants.</dd></div>
+        <div><dt>Self-contained</dt><dd>One room with its own toilet and shower inside. The favourite for students.</dd></div>
+        <div><dt>Studio</dt><dd>A self-contained room big enough for a small kitchen corner.</dd></div>
+        <div><dt>Room and parlour</dt><dd>A bedroom plus a sitting room, with its own toilet. Good for two.</dd></div>
+        <div><dt>Advance</dt><dd>Rent paid at the start, often 6 or 12 months. We always tell you how many.</dd></div>
+        <div><dt>Caution</dt><dd>A deposit, usually one month, given back when you leave the room clean.</dd></div>
+        <div><dt>Prepaid meter</dt><dd>Your own light meter. You buy units and nobody shares your bill.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 5. How it works -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <h2>From the map to your keys</h2>
+      <ol class="steps">
+        <li><span class="steps__n">1</span><h3>Ask</h3><p>Tap "Still free?" on a room. WhatsApp opens with the room's code already written.</p></li>
+        <li><span class="steps__n">2</span><h3>See it</h3><p>We meet you there the same day or the next. Visiting is free, and there is no form to fill.</p></li>
+        <li><span class="steps__n">3</span><h3>Move in</h3><p>You pay the landlord directly. Our fee is half of one month's rent, only when you take the room.</p></li>
+      </ol>
+      <a class="btn" data-wa="Hello Campus Keys, I am looking for a room near UB. Can you help me?" href="#"><svg class="ic"><use href="#i-chat"/></svg>Ask on WhatsApp</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <img src="assets/brand/logo-light.svg" width="320" height="100" alt="Campus Keys">
+      <a class="foot__phone" href="tel:+237650304701"><svg class="ic"><use href="#i-phone"/></svg>650 304 701</a>
+    </div>
+    <nav class="foot__nav" aria-label="Footer">
+      <a href="#map">Map</a><a href="#rooms">Rooms</a><a href="#quarters">Quarters</a><a href="#words">House words</a><a href="#how">How it works</a>
+    </nav>
+    <p class="foot__small">Office: UB Junction, Molyko, Buea. Monday to Saturday, 8 am to 6 pm. A concept website by <a href="https://github.com/michealmaterazii">materazii Micheal</a>; the rooms, rents and fee are examples.</p>
+    <p class="foot__small">Photos of Molyko by Betterfoto, Wikimedia Commons, CC BY-SA 4.0.</p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
